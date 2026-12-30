@@ -4,3 +4,4 @@ rdkit
 pandas
 plotly
 Pillow
+requests
